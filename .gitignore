@@ -1,0 +1,8 @@
+node_modules/
+client/dist/
+coverage/
+.env
+.env.local
+npm-debug.log*
+output/pdf/
+.postgres-local/
